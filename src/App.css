@@ -1,0 +1,98 @@
+/* Background */
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #f6f7f8;
+}
+
+/* Container */
+.container {
+  width: 30%;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Search */
+.search-box {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.search-box input {
+  width: 350px;
+  padding: 12px;
+  border-radius: 25px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: 0.3s;
+}
+
+.search-box input:focus {
+  border-color: #0a66c2;
+  box-shadow: 0 0 5px rgba(10, 102, 194, 0.3);
+}
+/* GRID = 1 row me 4 cards */
+.job-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 60px;
+}
+
+/* Card */
+.job-card {
+  background: #fff;
+  padding: 12px;
+  border-radius: 10px;
+  border: 2px solid #ddd;
+  transition: 0.3s;
+  gap:300px;
+}
+
+.job-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Title */
+.job-card h3 {
+  font-size: 15px;
+  margin: 0;
+  color: #0a66c2;
+}
+
+/* Text */
+.job-card p {
+  font-size: 13px;
+  color: #555;
+  margin: 8px 0;
+}
+
+/* 🔥 SMALL BUTTON */
+.job-card button {
+  padding: 5px 10px;      /* 👈 chota */
+  font-size: 12px;        /* 👈 text chota */
+  border-radius: 15px;
+  border: none;
+  background: #0a66c2;
+  color: white;
+  cursor: pointer;
+  width: auto;            /* 👈 full width hata diya */
+}
+
+.job-card button:hover {
+  background: #004182;
+}
+
+/* 📱 Responsive */
+@media (max-width: 1000px) {
+  .job-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .job-grid {
+    grid-template-columns: 1fr;
+  }
+}

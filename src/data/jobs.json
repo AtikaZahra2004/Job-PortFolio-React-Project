@@ -1,0 +1,35 @@
+[
+    {
+        "id":1,
+        "title":"react Developer",
+        "body":"Frontend development using react"
+    },
+    {
+        "id":2,
+        "title":"Python Developer",
+        "body":"Backend using django"
+    },
+    {
+        "id":3,
+        "title":"html developer",
+        "body":"frontend developer"
+    },
+      {
+    "id": 4,
+    "title": "Frontend Developer",
+    "body": "React + UI work"
+  },
+
+    {
+    "id": 5,
+    "title": "Backend Developer",
+    "body": "django database"
+  },
+
+    {
+    "id": 6,
+    "title": "Data Entry Operator",
+    "body": "Handle office data and records"
+  }
+
+]
